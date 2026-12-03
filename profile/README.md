@@ -18,7 +18,6 @@ At formigas, we use those tools on a daily basis 👇
 
 **Cross-platform**
 
-- 🧘 [**homodea Meditation**](https://apps.apple.com/de/app/homodea-meditation/id1640042438) & 📱[**homodea**](https://apps.apple.com/de/app/homodea/id6473463334), two flutter apps for life design coach Veit Lindau, sharing a common package
 - 🔋 [**chargeBIG**](https://apps.apple.com/de/app/chargebig/id1495948606), a flutter app for charging cars, making any other physical interaction obsolete (certified by German Eichamt)
 - 🔦 [**Lupine Light Control**](https://apps.apple.com/de/app/lupine-light-control-3-0/id1582228436), a flutter app for managing (and controlling) high-end bicycle lightning
 - 🤖 **horstOS**, an Android Custom ROM with apps, for managing a entry-level industry robot on a tablet
